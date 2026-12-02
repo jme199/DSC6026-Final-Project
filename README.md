@@ -30,7 +30,7 @@ Dataset details and attribution are available on the [SNAP Facebook dataset page
 | D | Node removal and structural robustness | `structural_removal.py` | [Network robustness](report/D_network_robustness.md) |
 | E | Paired diffusion interventions | `intervention_diffusion.py` | [Intervention diffusion](report/E_intervention_diffusion.md) |
 
-The `main` branch contains the shared inputs, A/C/D/E code and results, and all five report sections. B's complete code, labels, density matrix, bridge analysis, and figures are available on the [task-b-community-structure branch](https://github.com/jme199/DSC6026-Final-Project/tree/task-b-community-structure).
+The `main` branch contains the shared inputs, A/C/D/E code and results, and all five report sections.
 
 ## Experimental configuration
 
