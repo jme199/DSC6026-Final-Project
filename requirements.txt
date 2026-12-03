@@ -1,0 +1,15 @@
+# DSC6026 Final Project: shared pip dependencies for main-branch analyses.
+# Recorded Python version: 3.12.7
+# Install with: python -m pip install -r requirements.txt
+
+numpy==1.26.4
+scipy==1.16.3
+networkx==3.3
+matplotlib==3.9.2
+pandas==2.2.2
+
+# Member B's DC-SBM analysis additionally requires graph-tool 3.9.
+# graph-tool is installed separately via conda-forge, not pip.
+# B's recorded environment uses matplotlib-base 3.11.2 instead of the pin above.
+# See README.md, "Community and block analysis", for the separate environment.
+# Official installation guide: https://graph-tool.skewed.de/installation.html
